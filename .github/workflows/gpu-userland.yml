@@ -1,4 +1,4 @@
-name: gpu-userland
+﻿name: gpu-userland
 
 # The GPU's user space for CoreAnimation's OpenGL ES renderer: Mesa (freedreno + softpipe, behind
 # OSMesa) and our two libraries, built with Xcode's iPhoneOS SDK. They go to /topaz/lib in the root;
@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-14
     steps:
       - uses: actions/checkout@v4
 
@@ -58,3 +58,4 @@ jobs:
           name: gpu-userland
           path: out/
           retention-days: 14
+
