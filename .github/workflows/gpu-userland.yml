@@ -16,9 +16,6 @@ on:
       - "userland/mesa/**"
       - ".github/workflows/gpu-userland.yml"
 
-concurrency:
-  group: gpu-userland-${{ github.ref }}
-  cancel-in-progress: true
 
 jobs:
   build:
@@ -58,4 +55,5 @@ jobs:
           name: gpu-userland
           path: out/
           retention-days: 14
+
 
